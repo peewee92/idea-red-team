@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Archives / packages
+*.zip
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Logs & temp
+*.log
+*.tmp
+node_modules/
